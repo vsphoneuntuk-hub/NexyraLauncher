@@ -11,6 +11,19 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      - name: Pasang ikon
+        run: |
+          which convert || (sudo apt-get update && sudo apt-get install -y imagemagick)
+          RES=ZalithLauncher/src/main/res
+          for s in mdpi:48:108 hdpi:72:162 xhdpi:96:216 xxhdpi:144:324 xxxhdpi:192:432; do
+            IFS=: read d a f <<< "$s"
+            D=$RES/mipmap-$d
+            rm -f $D/ic_launcher.* $D/ic_launcher_round.* $D/ic_launcher_foreground.*
+            convert nexyra.png -resize ${a}x${a} -background none -gravity center -extent ${a}x${a} $D/ic_launcher.png
+            cp $D/ic_launcher.png $D/ic_launcher_round.png
+            n=$((f*60/100))
+            convert nexyra.png -resize ${n}x${n} -background none -gravity center -extent ${f}x${f} $D/ic_launcher_foreground.png
+          done
       - run: chmod +x gradlew
       - run: ./gradlew ZalithLauncher:assembleDebug -Darch=arm64
       - uses: actions/upload-artifact@v4
