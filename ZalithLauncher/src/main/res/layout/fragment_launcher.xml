@@ -334,6 +334,8 @@
                     android:layout_marginBottom="@dimen/_8sdp"
                     android:text="@string/main_launch"
                     android:textAllCaps="true"
+                    android:backgroundTint="#6D28D9"
+                    android:textColor="#FFFFFF"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
