@@ -34,14 +34,26 @@
                 <ImageView
                     android:id="@+id/title"
                     android:layout_width="0dp"
-                    android:layout_height="@dimen/_28sdp"
+                    android:layout_height="@dimen/_48sdp"
                     android:layout_marginTop="@dimen/_16sdp"
-                    android:src="@drawable/app_name_title"
+                    android:src="@mipmap/ic_launcher"
                     android:scaleType="centerInside"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toTopOf="parent"
                     tools:ignore="ContentDescription" />
+
+                <TextView
+                    android:id="@+id/unofficial"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:layout_marginTop="@dimen/_8sdp"
+                    android:text="Modifikasi tidak resmi dari Zalith Launcher"
+                    android:textSize="@dimen/_12ssp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/title" />
 
                 <TextView
                     android:id="@+id/dec1"
@@ -53,7 +65,7 @@
                     android:textStyle="bold"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@id/title" />
+                    app:layout_constraintTop_toBottomOf="@id/unofficial" />
 
                 <TextView
                     android:id="@+id/dec2"
@@ -116,6 +128,7 @@
 
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/discord_button"
+                    android:visibility="gone"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="@dimen/_8sdp"
@@ -165,6 +178,7 @@
 
                 <com.movtery.zalithlauncher.ui.view.AnimButton
                     android:id="@+id/sponsor"
+                    android:visibility="gone"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="@dimen/_4sdp"
