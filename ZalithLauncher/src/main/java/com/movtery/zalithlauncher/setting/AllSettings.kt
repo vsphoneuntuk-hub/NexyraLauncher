@@ -26,7 +26,7 @@ class AllSettings {
         val ignoreNotchLauncher = BooleanSettingUnit("ignoreNotchLauncher", true)
 
         @JvmStatic
-        val resolutionRatio = IntSettingUnit("resolutionRatio", 100)
+        val resolutionRatio = IntSettingUnit("resolutionRatio", 70)
 
         @JvmStatic
         val sustainedPerformance = BooleanSettingUnit("sustainedPerformance", false)
@@ -158,13 +158,13 @@ class AllSettings {
         val downloadSource = StringSettingUnit("downloadSource", "default")
 
         @JvmStatic
-        val maxDownloadThreads = IntSettingUnit("maxDownloadThreads", 64)
+        val maxDownloadThreads = IntSettingUnit("maxDownloadThreads", 8)
 
         @JvmStatic
         val launcherTheme = StringSettingUnit("launcherTheme", "system")
 
         @JvmStatic
-        val animation = BooleanSettingUnit("animation", true)
+        val animation = BooleanSettingUnit("animation", false)
 
         @JvmStatic
         val animationSpeed = IntSettingUnit("animationSpeed", 600)
