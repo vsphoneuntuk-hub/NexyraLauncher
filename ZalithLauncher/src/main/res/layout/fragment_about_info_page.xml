@@ -34,9 +34,9 @@
                 <ImageView
                     android:id="@+id/title"
                     android:layout_width="0dp"
-                    android:layout_height="@dimen/_48sdp"
+                    android:layout_height="@dimen/_60sdp"
                     android:layout_marginTop="@dimen/_16sdp"
-                    android:src="@mipmap/ic_launcher"
+                    android:src="@drawable/nexyra_title"
                     android:scaleType="centerInside"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
